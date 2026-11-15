@@ -51,14 +51,19 @@
 <!-- ============================== УКРАЇНСЬКА ============================== -->
 <article data-lang="uk" class="active" lang="uk">
 <h2 style="margin-top:1rem">Політика конфіденційності</h2>
-<p class="meta">Чинна з: 27 жовтня 2026 · Остання зміна: 27 жовтня 2026</p>
+<p class="meta">Чинна з: 27 жовтня 2026 · Остання зміна: 15 листопада 2026</p>
 
 <div class="summary">
-<p>Коротко: застосунок ReaderNew для Android <strong>не збирає даних про вас</strong>, не містить реклами й
-власної аналітики, не вимагає облікового запису. Усе, що стосується ваших книг і читання, залишається на вашому
-пристрої. Дані залишають пристрій лише тоді, коли ви самі надсилаєте уривок тексту AI-сервісу,
-відкриваєте онлайн-каталог книг, купуєте через Google Play або користуєтеся перекладом — тоді бібліотека перекладу
-Google ML Kit надсилає Google технічну діагностику (розділ 5.5).</p>
+<p>Коротко: розробник застосунку ReaderNew для Android <strong>не збирає даних про вас</strong> — йому надходять лише скарги на відповіді AI, які ви надсилаєте самі (розділ 5.3), і
+знеособлена статистика збоїв від Google Play (розділ 6). Застосунок не містить реклами й власної аналітики, не
+вимагає облікового запису, а ваші книги, бібліотека й дані читання зберігаються на пристрої. Дані залишають
+пристрій у таких випадках, і про кожен нижче: AI-сервіс, який ви підключили самі, — ваші запитання з уривком
+тексту й даними книги, а також службові запити без даних книги (5.1); скарга на відповідь AI (5.3);
+онлайн-каталог книг (5.4); переклад — бібліотека Google ML Kit надсилає Google технічну діагностику (5.5);
+Google Play — покупка й перевірка покупки (5.6). Крім того, сам Android може робити резервну копію у ваш
+обліковий запис Google (розділ 2) і передавати Google Play знеособлені звіти про збої (розділ 6). У термінах
+Google Play надсилання даних AI-сервісу й діагностика ML Kit — це «збирання» даних застосунком; так їх і
+позначено в розділі «Безпека даних» на сторінці застосунку в Google Play.</p>
 </div>
 
 <h3>1. Хто відповідає за застосунок</h3>
@@ -74,8 +79,9 @@ Google ML Kit надсилає Google технічну діагностику (�
 <li>історію AI-чату по кожній книзі (якщо ви користуєтеся AI), яку можна очистити будь-коли;</li>
 <li>кеш обкладинок і конвертованих книг.</li>
 </ul>
-<p>Ці дані не передаються розробнику й нікому іншому. Вони видаляються разом із застосунком або через
-«Очистити дані» в системних налаштуваннях.</p>
+<p>Розробнику ці дані не передаються — крім відповіді AI, на яку ви самі надсилаєте скаргу (розділ 5.3).
+AI-сервісу йде лише те, що названо в розділі 5.1, і лише за вашою дією.
+Дані видаляються разом із застосунком або через «Очистити дані» в системних налаштуваннях.</p>
 <p><strong>Резервне копіювання.</strong> Android може робити резервну копію бази бібліотеки й налаштувань у ваш
 обліковий запис Google засобами системи (Android Auto Backup), якщо ви увімкнули це на пристрої. Копія
 належить вам і зберігається за правилами Google; розробник доступу до неї не має. Ключі AI, паролі
@@ -83,8 +89,8 @@ Google ML Kit надсилає Google технічну діагностику (�
 
 <h3>3. Доступ до файлів</h3>
 <p>Застосунок не запитує дозволу на всю пам’ять пристрою. Книги й папки ви обираєте самі через системний
-діалог вибору файлів; застосунок бачить лише те, що ви обрали. Файли книг читаються на пристрої і нікуди
-не надсилаються. «Видалити книгу» видаляє файл лише після вашого підтвердження. Файл, відкритий «з допомогою» з месенджера чи
+діалог вибору файлів; застосунок бачить лише те, що ви обрали. Файли книг читаються на пристрої, і файл
+книги цілком нікуди не надсилається; уривки, які за вашою дією йдуть AI-сервісу, названо в розділі 5.1. «Видалити книгу» видаляє файл лише після вашого підтвердження. Файл, відкритий «з допомогою» з месенджера чи
 іншого застосунку без постійного доступу, застосунок копіює у своє сховище, щоб книга відкривалася й після
 перезапуску. Цю копію, як і будь-яку книгу, можна відкрити в іншому застосунку, надіслати через «Поділитися» чи
 зберегти в теку на свій вибір («Інфо» → «Зберегти копію…») — і без покупки. Файл передається лише на вашу дію і
@@ -98,14 +104,33 @@ Groq). Ключ зберігається <strong>лише на вашому пр
 
 <h3>5. Коли дані залишають пристрій</h3>
 <p><strong>5.1. AI-сервіси — лише за вашою дією.</strong> AI вимкнений, доки ви самі його не підключите. Перед
-першим запитом застосунок показує, які дані й кому буде надіслано, і просить підтвердити вік 18+ та згоду.
-Після цього, лише коли ви натискаєте «Запитати», «Пояснити», відправляєте повідомлення в чаті або обираєте
-пункт меню AI, обраному вами сервісу надсилаються: уривок тексту книги (виділений фрагмент або поточна
-сторінка) і ваше запитання; назва й автор книги як контекст; попередні повідомлення цього чату (у межах
-ліміту сервісу). Для порад меню ★ («Схожі книги», «Порада за смаком», «Наступна книга серії») — ще короткий перелік книг вашої
-бібліотеки: назви, автори, серія з номером, жанри й позначка «прочитано» (до кількох десятків книг), без шляхів до
-файлів, позицій читання, нотаток і тексту книг. Передача захищена шифруванням (HTTPS). Розробник ReaderNew цих запитів не бачить і не
-зберігає. Далі текст обробляється сервісом за його власними умовами й політикою:
+першим запитом застосунок показує, які дані й кому буде надіслано, і просить підтвердити вік 18+ та згоду;
+коли цей опис змінюється, застосунок показує його знову й просить погодитися ще раз. Після цього, лише коли ви
+надсилаєте запитання в чаті AI — своє або готове (кнопкою з питанням), сервісу, який ви підключили своїм ключем,
+надсилаються:</p>
+<ul>
+<li>ваше запитання й історія цього чату — і ваші повідомлення, і відповіді AI (у межах ліміту сервісу): усе, що вже
+надіслано в чаті, зокрема фрагменти й перелік книг, іде з наступними запитаннями, доки ви не очистите чат;</li>
+<li>виділений фрагмент або текст поточної сторінки — до 2000 знаків за раз;</li>
+<li>дані книги як контекст: назва, автори, серія з номером, мова книги, анотація (до 600 знаків), прогрес читання
+у відсотках, назва поточного розділу й позначка «прочитано», якщо вона є;</li>
+<li>мова, якою відповідати, за налаштуванням AI («Мовою інтерфейсу» — мова застосунку, а за «Як у системі» — мова системи; «Мовою книги» — мова книги, а якщо вона невідома, — мова застосунку; «Мовою запиту» — нічого) і службові правила відповіді застосунку;</li>
+<li>для порад меню ★ («Схожі книги», «Порада за смаком», «Наступна книга серії») — ще жанри поточної книги й перелік
+до 40 інших книг вашої бібліотеки: назви, автори, серія з номером, жанри й стан читання («прочитано», «читаю»), без
+анотацій, позицій читання й тексту цих книг.</li>
+</ul>
+<p>Файл книги цілком, шляхи до файлів, нотатки й закладки не надсилаються. У PDF і TXT назва книги — це ім’я файла (у PDF з ім’ям «Автор - Назва» — ще й автор), і саме воно йде як
+назва; так само, якщо назви немає в метаданих EPUB чи FB2. Якщо сервіс чи модель не відповідає або
+відмовляє, той самий запит іде іншій моделі чи наступному з підключених вами сервісів. Якщо запитання не дійшло через
+ліміт сервісу, а ви підключили ще один, застосунок один раз сам надсилає те саме запитання туди. Під час підключення
+сервісу застосунок перевіряє ключ коротким тестовим запитом без даних книги. Якщо підключено OpenRouter, застосунок
+питає в нього, скільки безкоштовних запитів лишилося (лише з ключем, без тексту), — після підключення й щоразу, коли ви
+відкриваєте «Налаштування»; а під час запитів оновлює список безкоштовних моделей OpenRouter — зазвичай не частіше ніж раз на 6 годин і ще
+раз, якщо обрана модель зникла; без ключа й тексту. Передача захищена шифруванням (HTTPS). Запит іде з вашим ключем,
+тож сервіс пов’язує його з вашим обліковим записом у ньому і, як будь-який сервер, бачить вашу IP-адресу. Розробник
+ReaderNew цих запитів не бачить і не зберігає; йому надходять лише скарги, які ви самі надсилаєте (розділ 5.3). Далі
+текст обробляється сервісом за його власними умовами й політикою (OpenRouter передає запит постачальникові обраної
+моделі):
 <a href="https://openrouter.ai/privacy">OpenRouter</a>,
 <a href="https://policies.google.com/privacy">Google (Gemini API, AI Studio)</a>,
 <a href="https://groq.com/privacy-policy">Groq</a>. Безкоштовні тарифи цих сервісів можуть передбачати
@@ -115,9 +140,10 @@ Groq). Ключ зберігається <strong>лише на вашому пр
 OpenRouter (OAuth PKCE). Після підтвердження браузер повертає вас у застосунок; якщо повернення йде через
 сторінку цього сайту, вона лише відкриває застосунок і нічого не зберігає й не записує.</p>
 <p><strong>5.3. Скарги на відповіді AI.</strong> Біля кожної відповіді AI є кнопка «Поскаржитися». Коли ви нею
-користуєтеся, розробнику надсилаються текст відповіді, назва моделі, обрана вами причина і ваш коментар,
+користуєтеся, розробнику надсилаються текст відповіді, сервіс і назва моделі, обрана вами причина і ваш коментар,
 якщо ви його написали, а також версія застосунку й час скарги. Ідентифікаторів вашого пристрою чи
-облікового запису в скарзі немає, тому не пишіть у коментарі особистих даних. Скарги використовуються лише для обмеження небажаних
+облікового запису в скарзі немає, тому не пишіть у коментарі особистих даних. Відповідь AI може цитувати ваше
+запитання чи текст книги. Скарги використовуються лише для обмеження небажаних
 відповідей і зберігаються не довше 12 місяців. Скарги надходять у таблицю Google розробника через сервіс Google Apps Script: Google зберігає й обробляє їх
 як постачальник послуги за своїми правилами; як і будь-який сервер, він бачить IP-адресу запиту, розробник її не
 отримує.</p>
@@ -173,9 +199,11 @@ Google Play застосунок отримує лише токен покупк
 
 <h3>9. Ваші права</h3>
 <p>Усі дані застосунку знаходяться у вас: їх можна переглянути, експортувати (дані читання — у файл JSON з
-налаштувань), очистити або видалити разом із застосунком. Розробник не зберігає ваших персональних даних,
-тому запити на доступ чи видалення стосуються лише скарг на AI (розділ 5.3): напишіть на адресу з розділу
-1, і їх буде видалено. Ви маєте право подати скаргу до органу захисту даних своєї країни.</p>
+налаштувань), очистити або видалити разом із застосунком; історію AI-чату книги видаляє «Очистити» в чаті (для всіх
+книг одразу — пункт у налаштуваннях AI). Надіслане AI-сервісу зберігається, якщо зберігається, у вашому обліковому
+записі в цьому сервісі й видаляється за його правилами. Розробник не зберігає ваших персональних даних, тому запити
+на доступ чи видалення стосуються лише скарг на AI (розділ 5.3): напишіть на адресу з розділу 1 і вкажіть приблизний
+час скарги й текст відповіді (ідентифікаторів у скарзі немає, тож інакше її не знайти) — і її буде видалено. Ви маєте право подати скаргу до органу захисту даних своєї країни.</p>
 
 <h3>10. Зміни політики</h3>
 <p>Про суттєві зміни ми повідомляємо оновленням цієї сторінки та записом у «Що нового» в Google Play. Дата
@@ -185,14 +213,19 @@ Google Play застосунок отримує лише токен покупк
 <!-- ================================ ENGLISH ================================ -->
 <article data-lang="en" lang="en">
 <h2 style="margin-top:1rem">Privacy Policy</h2>
-<p class="meta">Effective: 27 October 2026 · Last updated: 27 October 2026</p>
+<p class="meta">Effective: 27 October 2026 · Last updated: 15 November 2026</p>
 
 <div class="summary">
-<p>In short: the ReaderNew app for Android <strong>does not collect data about you</strong>, has no ads or
-analytics of its own and needs no account. Everything about your books and reading stays on your device. Data leaves
-the device only when you yourself send a text passage to an AI service, open an online book catalogue, buy
-through Google Play or use translation — then the Google ML Kit translation library sends Google technical
-diagnostics (section 5.5).</p>
+<p>In short: the developer of the ReaderNew app for Android <strong>does not collect data about you</strong>; the developer only receives the reports on AI answers that you
+send yourself (section 5.3) and anonymized crash statistics from Google Play (section 6). The app has no ads or
+analytics of its own and needs no account, and your books, library and reading data are stored on the device.
+Data leaves the device in these cases, each described below: the AI service you connected yourself — your
+questions with a text passage and book details, and also service requests without book data (5.1); a report on
+an AI answer (5.3); an online book catalog (5.4); translation — the Google ML Kit library sends Google technical
+diagnostics (5.5); Google Play — the purchase and purchase checks (5.6). In addition, Android itself may make a
+backup to your Google account (section 2) and pass anonymized crash reports to Google Play (section 6). In Google
+Play terms, sending data to an AI service and the ML Kit diagnostics count as data "collected" by the app, and
+they are marked that way in the Data safety section of the app's Google Play page.</p>
 </div>
 
 <h3>1. Who is responsible for the app</h3>
@@ -208,8 +241,8 @@ Privacy contact: <a href="mailto:ysobchuk594@gmail.com">ysobchuk594@gmail.com</a
 <li>the AI chat history for each book (if you use AI), which you can clear at any time;</li>
 <li>caches of covers and converted books.</li>
 </ul>
-<p>This data is not sent to the developer or to anyone else. It is deleted together with the app or through
-"Clear data" in the system settings.</p>
+<p>This data is not sent to the developer, except the AI answer you report yourself (section 5.3).
+An AI service receives only what section 5.1 lists, and only on your action. The data is deleted together with the app or through "Clear data" in the system settings.</p>
 <p><strong>Backup.</strong> Android may back up the library database and settings to your Google account using
 the system backup (Android Auto Backup) if you have enabled it on the device. The backup is yours and is kept
 under Google's rules; the developer has no access to it. AI keys, catalogue passwords and caches are excluded
@@ -217,8 +250,8 @@ from the backup.</p>
 
 <h3>3. File access</h3>
 <p>The app does not request access to all storage on the device. You choose books and folders yourself through
-the system file picker; the app sees only what you selected. Book files are read on the device and never
-uploaded. "Delete book" removes a file only after your confirmation. A file opened with ReaderNew from a
+the system file picker; the app sees only what you selected. Book files are read on the device, and a book
+file is never uploaded as a whole; the passages sent to an AI service on your action are listed in section 5.1. "Delete book" removes a file only after your confirmation. A file opened with ReaderNew from a
 messenger or another app without lasting access is copied into the app's storage, so the book still opens after a
 restart. Like any book, this copy can be opened in another app, sent with "Share" or saved to a folder of your choice
 (Info → "Save a copy…"), with or without a purchase. A file is passed on only on your action and only to the app you
@@ -233,13 +266,34 @@ uninstalling the app.</p>
 <h3>5. When data leaves the device</h3>
 <p><strong>5.1. AI services, only on your action.</strong> AI is off until you connect it yourself. Before the
 first request the app shows what will be sent and to whom, and asks you to confirm that you are 18 or older
-and agree. After that, only when you tap Ask, Explain, send a chat message or choose an AI menu item, the
-following is sent to the service you chose: a passage of the book (the selected fragment or the current
-page) and your question; the book title and author as context; the previous messages of this chat (within
-the service's limit). For the ★ menu recommendations (Similar books, Recommend by taste, Next in series) — also a short list of books
-from your library: titles, authors, series with number, genres and a "read" mark (up to a few dozen books), without
-file paths, reading positions, notes or book text. The transfer is encrypted (HTTPS). The developer of ReaderNew does not see or store
-these requests. The text is then processed by the service under its own terms and privacy policy:
+and agree; when that description changes, the app shows it again and asks you to agree again. After that, only
+when you send a question in the AI chat, typed or picked from a suggested question, the following is sent to the
+service you connected with your own key:</p>
+<ul>
+<li>your question and the history of this chat, both your messages and the AI's answers (within the service's
+limit): everything already sent in the chat, including passages and book lists, goes with later questions until
+you clear the chat;</li>
+<li>the selected passage or the text of the current page, up to 2,000 characters at a time;</li>
+<li>book details as context: title, authors, series with number, book language, annotation (up to 600
+characters), reading progress as a percentage, the current chapter title and whether the book is marked as
+finished;</li>
+<li>the language to answer in, per the AI settings ("In the app language": the app's language, which is the system language under "System default"; "In the book's language": the book's language, or the app's language if it is unknown; "Same as the question": nothing), and the app's answer rules;</li>
+<li>for the ★ menu recommendations (Similar books, Recommend by taste, Next in series), also the current book's
+genres and a list of up to 40 other books in your library: titles, authors, series with number, genres and
+reading status (finished, reading), without annotations, reading positions or the text of those books.</li>
+</ul>
+<p>The whole book file, file paths, notes and bookmarks are never sent. For PDF and TXT files, the book title is the file name (for a PDF named "Author - Title", the author too), and
+that is what is sent as the title; the same applies when an EPUB or FB2 file has no title in its metadata. If a service or model does not answer or
+refuses, the same request goes to another model or to the next service you connected. If a question failed because
+of a service's limit and you then connect another service, the app sends that same question there once on its own.
+When you connect a service, the app checks the key with a short test request without any book data. If OpenRouter
+is connected, the app asks it how many free requests are left (key only, no text) after connecting and every time
+you open Settings; and during requests it refreshes the list of free OpenRouter models — usually at most once every 6 hours, and
+again if the chosen model has disappeared; no key, no text. The transfer is encrypted (HTTPS). The request
+carries your key, so the service links it to your account there and, like any server, sees your IP address. The
+developer of ReaderNew does not see or store these requests; the developer only receives the reports you send
+yourself (section 5.3). The text is then processed by the service under its own terms and privacy policy
+(OpenRouter passes the request on to the provider of the chosen model):
 <a href="https://openrouter.ai/privacy">OpenRouter</a>,
 <a href="https://policies.google.com/privacy">Google (Gemini API, AI Studio)</a>,
 <a href="https://groq.com/privacy-policy">Groq</a>. Free tiers of these services may store text or use it for
@@ -248,9 +302,10 @@ model training. Do not send personal data, yours or other people's, through AI.<
 OpenRouter website (OAuth PKCE). After you confirm, the browser returns you to the app; if the return goes
 through a page on this website, that page only opens the app and stores or logs nothing.</p>
 <p><strong>5.3. Reports about AI answers.</strong> Every AI answer has a Report button. When you use it, the
-developer receives the answer text, the model name, the reason you chose and your comment, if you wrote
+developer receives the answer text, the service and model name, the reason you chose and your comment, if you wrote
 one, plus the app version and the time of the report. The report contains no identifiers of your device
-or account, so do not put personal data in the comment. Reports are used only to limit unwanted answers and are kept for no
+or account, so do not put personal data in the comment. The AI answer may quote your question or the book
+text. Reports are used only to limit unwanted answers and are kept for no
 longer than 12 months. Reports arrive in the developer's Google spreadsheet through the Google Apps Script service: Google stores and
 processes them as a service provider under its own terms; like any server, it sees the IP address of the request,
 which the developer does not receive.</p>
@@ -308,8 +363,11 @@ services. AI features are enabled only after age confirmation.</p>
 
 <h3>9. Your rights</h3>
 <p>All app data is in your hands: you can view it, export it (reading data to a JSON file from the settings),
-clear it or delete it together with the app. The developer keeps no personal data about you, so access or
-deletion requests apply only to AI answer reports (section 5.3): write to the address in section 1 and they
+clear it or delete it together with the app; a book's AI chat history is deleted with Clear in the chat (for all books
+at once, with the item in the AI settings). What was sent to an AI service is kept, if at all, in your account with
+that service and is deleted under its rules. The developer keeps no personal data about you, so access or deletion
+requests apply only to AI answer reports (section 5.3): write to the address in section 1 and give the approximate
+time of the report and the answer text (reports carry no identifiers, so there is no other way to find yours), and it
 will be deleted. You have the right to lodge a complaint with the data protection authority of your
 country.</p>
 
