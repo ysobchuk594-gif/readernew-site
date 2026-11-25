@@ -51,7 +51,7 @@
 <!-- ============================== УКРАЇНСЬКА ============================== -->
 <article data-lang="uk" class="active" lang="uk">
 <h2 style="margin-top:1rem">Політика конфіденційності</h2>
-<p class="meta">Чинна з: 27 жовтня 2026 · Остання зміна: 18 листопада 2026</p>
+<p class="meta">Чинна з: 27 жовтня 2026 · Остання зміна: 25 листопада 2026</p>
 
 <div class="summary">
 <p>Коротко: розробник застосунку ReaderNew для Android <strong>не збирає даних про вас</strong> — йому надходять лише скарги на відповіді AI, які ви надсилаєте самі (розділ 5.3), і
@@ -147,13 +147,16 @@ OpenRouter (OAuth PKCE). Після підтвердження браузер п
 відповідей і зберігаються не довше 12 місяців. Скарги надходять у таблицю Google розробника через сервіс Google Apps Script: Google зберігає й обробляє їх
 як постачальник послуги за своїми правилами; як і будь-який сервер, він бачить IP-адресу запиту, розробник її не
 отримує.</p>
-<p><strong>5.4. Онлайн-каталоги книг (OPDS).</strong> Каталоги ви додаєте самі; заздалегідь доданий лише Project
-Gutenberg (суспільне надбання). Під час перегляду каталогу та завантаження книги застосунок звертається до
+<p><strong>5.4. Онлайн-каталоги книг (OPDS).</strong> Каталоги ви додаєте самі; заздалегідь додано три бібліотеки
+книг суспільного надбання й книг, які дозволено поширювати безкоштовно: Project Gutenberg (gutenberg.org), Wolne
+Lektury (wolnelektury.pl) і Ebooks libres et gratuits (ebooksgratuits.com); кожну можна сховати зі списку. Під час
+перегляду каталогу та завантаження книги застосунок звертається до
 сервера цього каталогу, і той бачить ваші запити так само, як сайт бачить відвідувача браузера. Логін і
 пароль каталогу, якщо потрібні, зберігаються зашифрованими лише на пристрої. Розробник не є стороною цього
 обміну.</p>
-<p>З’єднання з каталогом зашифроване (HTTPS). Виняток — каталог, який ви самі додали з адресою <code>http://</code> і підтвердили в діалозі «Незахищене з’єднання»: з ним адреса, логін, пароль і книги передаються відкрито, і їх може побачити чи підмінити будь-хто в тій самій мережі чи на шляху до сервера. Project Gutenberg і завантаження за прямим посиланням — лише через HTTPS.</p>
-<p>Книги Project Gutenberg — суспільне надбання. За право на книги з каталогів і файлів, які ви додаєте самі,
+<p>З’єднання з каталогом зашифроване (HTTPS). Виняток — каталог, який ви самі додали з адресою <code>http://</code> і підтвердили в діалозі «Незахищене з’єднання»: з ним адреса, логін, пароль і книги передаються відкрито, і їх може побачити чи підмінити будь-хто в тій самій мережі чи на шляху до сервера. Вбудовані каталоги й завантаження за прямим посиланням — лише через HTTPS.</p>
+<p>Книги вбудованих каталогів і умови користування ними — від самих бібліотек. Строки авторського права в країнах
+різні, тож перевірте, чи книга вільна там, де ви. За право на книги з каталогів і файлів, які ви додаєте самі,
 відповідаєте ви. Правовласникам: <a href="mailto:ysobchuk594@gmail.com">ysobchuk594@gmail.com</a>.</p>
 <p><strong>5.5. Переклад і озвучування.</strong> Переклад виконується на пристрої (ML Kit). При першому перекладі на
 нову мову з серверів Google завантажується мовна модель — застосунок попереджає про розмір і просить
@@ -215,7 +218,7 @@ Google Play застосунок отримує лише токен покупк
 <!-- ================================ ENGLISH ================================ -->
 <article data-lang="en" lang="en">
 <h2 style="margin-top:1rem">Privacy Policy</h2>
-<p class="meta">Effective: 27 October 2026 · Last updated: 18 November 2026</p>
+<p class="meta">Effective: 27 October 2026 · Last updated: 25 November 2026</p>
 
 <div class="summary">
 <p>In short: the developer of the ReaderNew app for Android <strong>does not collect data about you</strong>; the developer only receives the reports on AI answers that you
@@ -311,13 +314,16 @@ text. Reports are used only to limit unwanted answers and are kept for no
 longer than 12 months. Reports arrive in the developer's Google spreadsheet through the Google Apps Script service: Google stores and
 processes them as a service provider under its own terms; like any server, it sees the IP address of the request,
 which the developer does not receive.</p>
-<p><strong>5.4. Online book catalogues (OPDS).</strong> You add catalogues yourself; only Project Gutenberg
-(public domain) is included by default. While you browse a catalogue or download a book, the app connects to
+<p><strong>5.4. Online book catalogues (OPDS).</strong> You add catalogues yourself; three libraries of public
+domain books and books that may be shared for free are included by default: Project Gutenberg (gutenberg.org), Wolne
+Lektury (wolnelektury.pl) and Ebooks libres et gratuits (ebooksgratuits.com); each can be hidden from the list. While
+you browse a catalogue or download a book, the app connects to
 that catalogue's server, which sees your requests the way a website sees a browser visitor. A catalogue login
 and password, if required, are stored encrypted on the device only. The developer is not a party to this
 exchange.</p>
-<p>The connection to a catalogue is encrypted (HTTPS). The exception is a catalogue you added yourself with an <code>http://</code> address and confirmed in the “Insecure connection” dialog: for it, the address, login, password and books are sent unencrypted, and anyone on the same network or along the way to the server can see or alter them. Project Gutenberg and downloads by direct link use HTTPS only.</p>
-<p>Project Gutenberg books are in the public domain. For catalogues and files you add yourself, you are
+<p>The connection to a catalogue is encrypted (HTTPS). The exception is a catalogue you added yourself with an <code>http://</code> address and confirmed in the “Insecure connection” dialog: for it, the address, login, password and books are sent unencrypted, and anyone on the same network or along the way to the server can see or alter them. Built-in catalogues and downloads by direct link use HTTPS only.</p>
+<p>Books in the built-in catalogues and their terms of use come from the libraries themselves. Copyright terms differ
+between countries, so check that a book is free where you live. For catalogues and files you add yourself, you are
 responsible for the rights to those books. Rights holders: <a href="mailto:ysobchuk594@gmail.com">ysobchuk594@gmail.com</a>.</p>
 <p><strong>5.5. Translation and read-aloud.</strong> Translation runs on the device (ML Kit). The first time you
 translate into a new language, a language model is downloaded from Google's servers; the app warns about the
