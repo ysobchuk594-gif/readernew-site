@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ReaderNew — читалка для Android / Reader app for Android</title>
+<meta name="description" content="ReaderNew — читалка книг і програвач аудіокниг для Android. ReaderNew, a book reader and audiobook player for Android.">
+<!--
+  Домашня сторінка застосунку для екрана згоди Google (Google Auth Platform → Branding → «Application home page»;
+  T-595, docs/RELEASE.md, 4.4). Google вимагає, щоб домашня сторінка описувала застосунок, мала посилання на політику
+  конфіденційності (те саме, що на екрані згоди) і не збігалася з адресою політики. Політика — корінь сайту.
+  Публікується разом із випуском синхронізації з Google Диском.
+-->
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #faf7f2; --fg: #2b2520; --muted: #6b6259; --accent: #7a4a1e; --line: #e2d9cc; --card: #fffdf9;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #1e1a16; --fg: #ebe4da; --muted: #a79d91; --accent: #d9a46a; --line: #3a322b; --card: #26211c; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.55 Georgia, "Times New Roman", serif; }
+  header, main, footer { max-width: 44rem; margin: 0 auto; padding: 0 1rem; }
+  header { padding-top: 2rem; display: flex; flex-wrap: wrap; gap: 1rem; align-items: baseline; justify-content: space-between; }
+  h1 { font-size: 1.9rem; margin: 0; }
+  h2 { font-size: 1.3rem; margin: 2rem 0 .5rem; color: var(--accent); }
+  h3 { font-size: 1.05rem; margin: 1.4rem 0 .3rem; }
+  p, li { margin: .4rem 0; }
+  ul { padding-left: 1.3rem; }
+  a { color: var(--accent); }
+  .summary { background: var(--card); border: 1px solid var(--line); border-radius: .6rem; padding: .9rem 1.1rem; margin: 1.2rem 0; }
+  .lang { display: flex; gap: .4rem; font-family: system-ui, sans-serif; font-size: .9rem; }
+  .lang button { background: var(--card); color: var(--fg); border: 1px solid var(--line); border-radius: 2rem; padding: .3rem .9rem; cursor: pointer; }
+  .lang button[aria-pressed="true"] { background: var(--accent); color: var(--bg); border-color: var(--accent); }
+  footer { padding: 2.5rem 1rem 3rem; color: var(--muted); font-size: .9rem; border-top: 1px solid var(--line); margin-top: 2rem; }
+  /* Без JavaScript показуються обидві мови одна за одною. */
+  .js [data-lang]:not(.active) { display: none; }
+</style>
+</head>
+<body>
+<header>
+  <h1>ReaderNew</h1>
+  <nav class="lang" aria-label="Мова / Language">
+    <button type="button" data-switch="uk" aria-pressed="true" lang="uk">Українська</button>
+    <button type="button" data-switch="en" aria-pressed="false" lang="en">English</button>
+  </nav>
+</header>
+
+<main>
+<!-- ============================== УКРАЇНСЬКА ============================== -->
+<article data-lang="uk" class="active" lang="uk">
+<div class="summary">
+<p><strong>ReaderNew</strong> — читалка книг і програвач аудіокниг для Android від незалежного розробника з України.
+Без реклами й без облікового запису: 30 днів усе безкоштовно, потім один платіж назавжди.
+<a href="https://play.google.com/store/apps/details?id=app.readernew&amp;hl=uk">ReaderNew у Google Play</a> ·
+<a href="https://ysobchuk594-gif.github.io/readernew-site/">Політика конфіденційності</a></p>
+</div>
+
+<h2>Що вміє застосунок</h2>
+<ul>
+<li><strong>Книги:</strong> EPUB, FB2 і FB2.ZIP, MOBI і AZW3 (без DRM), DOCX, RTF, HTML, Markdown, TXT і PDF, комікси
+CBZ. Шрифти, теми, поля й інтервали, гортання сторінками чи прокруткою, книжковий режим, закладки, виділення з
+нотатками, пошук у книзі, читання вголос системним синтезатором (крім PDF і коміксів).</li>
+<li><strong>Бібліотека:</strong> додайте папки — застосунок сам знайде книги, комікси й аудіокниги, прочитає назви,
+авторів, серії й обкладинки; полиці «Читаю» й «Прочитані», добірки за авторами, серіями й жанрами.</li>
+<li><strong>Аудіокниги:</strong> MP3, M4A, OGG, Opus, FLAC і M4B, у фоні, з розділами, швидкістю й таймером сну.</li>
+<li><strong>Онлайн-каталоги:</strong> OPDS-каталоги вільних книг і будь-які, які ви додасте самі.</li>
+<li><strong>AI-помічник (за бажанням):</strong> чат про книгу без спойлерів через сервіс, який ви підключаєте своїм
+ключем. Вимкнений, доки ви його не підключите.</li>
+<li><strong>Синхронізація з Google Диском (за бажанням):</strong> позиції, закладки, нотатки, стан читання й самі
+книги — на всіх ваших пристроях з тим самим акаунтом Google.</li>
+</ul>
+
+<h2>Навіщо ReaderNew доступ до Google Диска</h2>
+<p>Лише для синхронізації, яку ви вмикаєте самі в «Налаштування → Синхронізація». Застосунок просить дві області
+доступу: <code>drive.appdata</code> — прихована тека застосунку на вашому Диску, де лежить стан читання ваших
+пристроїв, і <code>drive.file</code> — тека «ReaderNew» з книгами, які вивантажив сам застосунок. Інших ваших файлів
+на Диску ReaderNew не бачить. Дані лежать лише на вашому Диску й на ваших пристроях: власного сервера в розробника
+немає, і цих даних він не отримує. Вимкнути синхронізацію й видалити її дані можна в застосунку будь-коли. Докладно —
+у <a href="https://ysobchuk594-gif.github.io/readernew-site/">політиці конфіденційності</a>, розділ 5.7.</p>
+
+<h2>Контакти</h2>
+<p>Розробник: Юрій Собчук, Україна. Пошта: <a href="mailto:ysobchuk594@gmail.com">ysobchuk594@gmail.com</a>.</p>
+</article>
+
+<!-- ================================ ENGLISH ================================ -->
+<article data-lang="en" lang="en">
+<div class="summary">
+<p><strong>ReaderNew</strong> is a book reader and audiobook player for Android by an independent developer from
+Ukraine. No ads and no account: 30 days of everything free, then one payment forever.
+<a href="https://play.google.com/store/apps/details?id=app.readernew&amp;hl=en">ReaderNew on Google Play</a> ·
+<a href="https://ysobchuk594-gif.github.io/readernew-site/#en">Privacy Policy</a></p>
+</div>
+
+<h2>What the app does</h2>
+<ul>
+<li><strong>Books:</strong> EPUB, FB2 and FB2.ZIP, MOBI and AZW3 (DRM-free), DOCX, RTF, HTML, Markdown, TXT and PDF,
+CBZ comics. Fonts, themes, margins and spacing, paged or scrolling mode, book mode, bookmarks, highlights with notes,
+in-book search, read-aloud by the system speech engine (except PDF and comics).</li>
+<li><strong>Library:</strong> add folders and the app finds books, comics and audiobooks and reads titles, authors,
+series and covers; "Reading" and "Finished" shelves, collections by author, series and genre.</li>
+<li><strong>Audiobooks:</strong> MP3, M4A, OGG, Opus, FLAC and M4B, in the background, with chapters, speed and a
+sleep timer.</li>
+<li><strong>Online catalogs:</strong> OPDS catalogs of free books and any catalog you add yourself.</li>
+<li><strong>AI assistant (optional):</strong> spoiler-free chat about the book through a service you connect with
+your own key. Off until you connect it.</li>
+<li><strong>Google Drive sync (optional):</strong> positions, bookmarks, notes, reading status and the books
+themselves on all your devices with the same Google account.</li>
+</ul>
+
+<h2>Why ReaderNew asks for Google Drive access</h2>
+<p>Only for sync, which you turn on yourself in "Settings → Sync". The app asks for two access scopes:
+<code>drive.appdata</code>, the app's hidden folder in your Drive that holds the reading state of your devices, and
+<code>drive.file</code>, the "ReaderNew" folder with the books the app itself uploaded. ReaderNew does not see your
+other Drive files. The data is only in your Drive and on your devices: the developer has no server of their own and
+does not receive this data. You can turn sync off and delete its data in the app at any time. Details are in the
+<a href="https://ysobchuk594-gif.github.io/readernew-site/#en">Privacy Policy</a>, section 5.7.</p>
+
+<h2>Contact</h2>
+<p>Developer: Yurii Sobchuk, Ukraine. E-mail: <a href="mailto:ysobchuk594@gmail.com">ysobchuk594@gmail.com</a>.</p>
+</article>
+</main>
+
+<footer>
+  <span lang="uk">ReaderNew — читалка для Android. Google Play, Google Диск і Android — торговельні марки Google LLC.</span><br>
+  <span lang="en">ReaderNew is a reader app for Android. Google Play, Google Drive and Android are trademarks of Google LLC.</span>
+</footer>
+
+<script>
+  // Перемикач мови: без JavaScript обидві версії видно одну за одною (клас .js не додається).
+  (function () {
+    var root = document.documentElement;
+    root.classList.add('js');
+    var buttons = document.querySelectorAll('[data-switch]');
+    var articles = document.querySelectorAll('[data-lang]');
+    function show(code) {
+      articles.forEach(function (a) { a.classList.toggle('active', a.getAttribute('data-lang') === code); });
+      buttons.forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-switch') === code)); });
+      root.setAttribute('lang', code);
+      try { localStorage.setItem('readernew-lang', code); } catch (e) {}
+    }
+    buttons.forEach(function (b) { b.addEventListener('click', function () { show(b.getAttribute('data-switch')); }); });
+    var saved = null;
+    try { saved = localStorage.getItem('readernew-lang'); } catch (e) {}
+    var fromHash = location.hash === '#en' ? 'en' : location.hash === '#uk' ? 'uk' : null;
+    var fromBrowser = (navigator.language || '').toLowerCase().indexOf('uk') === 0 ? 'uk' : 'en';
+    show(fromHash || saved || fromBrowser);
+  })();
+</script>
+</body>
+</html>

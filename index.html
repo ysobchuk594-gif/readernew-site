@@ -51,18 +51,19 @@
 <!-- ============================== УКРАЇНСЬКА ============================== -->
 <article data-lang="uk" class="active" lang="uk">
 <h2 style="margin-top:1rem">Політика конфіденційності</h2>
-<p class="meta">Чинна з: 27 жовтня 2026 · Остання зміна: 25 листопада 2026</p>
+<p class="meta">Чинна з: 27 жовтня 2026 · Остання зміна: 17 грудня 2026</p>
 
 <div class="summary">
 <p>Коротко: розробник застосунку ReaderNew для Android <strong>не збирає даних про вас</strong> — йому надходять лише скарги на відповіді AI, які ви надсилаєте самі (розділ 5.3), і
 знеособлена статистика збоїв від Google Play (розділ 6). Застосунок не містить реклами й власної аналітики, не
-вимагає облікового запису, а ваші книги, бібліотека й дані читання зберігаються на пристрої. Дані залишають
+вимагає облікового запису, а ваші книги, бібліотека й дані читання зберігаються на пристрої<!-- sync --> — а якщо ви самі
+ввімкнете синхронізацію, ще й на вашому власному Google Диску (5.7)<!-- /sync -->. Дані залишають
 пристрій у таких випадках, і про кожен нижче: AI-сервіс, який ви підключили самі, — ваші запитання з уривком
 тексту й даними книги, а також службові запити без даних книги (5.1); скарга на відповідь AI (5.3);
-онлайн-каталог книг (5.4); переклад — бібліотека Google ML Kit надсилає Google технічну діагностику (5.5);
-Google Play — покупка й перевірка покупки (5.6). Крім того, сам Android може робити резервну копію у ваш
-обліковий запис Google (розділ 2) і передавати Google Play знеособлені звіти про збої (розділ 6). У термінах
-Google Play надсилання даних AI-сервісу й діагностика ML Kit — це «збирання» даних застосунком; так їх і
+онлайн-каталог книг чи сторінка, якою ви поділилися із застосунком (5.4); переклад — бібліотека Google ML Kit надсилає Google технічну діагностику (5.5);
+Google Play — покупка й перевірка покупки (5.6)<!-- sync -->; ваш Google Диск — синхронізація, якщо ви її ввімкнете (5.7)<!-- /sync -->. Крім того, сам Android може робити резервну копію у ваш
+акаунт Google (розділ 2) і передавати Google Play знеособлені звіти про збої (розділ 6). У термінах
+Google Play надсилання даних AI-сервісу<!-- sync -->, синхронізація з Диском<!-- /sync --> й діагностика ML Kit — це «збирання» даних застосунком; так їх і
 позначено в розділі «Безпека даних» на сторінці застосунку в Google Play.</p>
 </div>
 
@@ -71,26 +72,30 @@ Google Play надсилання даних AI-сервісу й діагнос�
 Зв’язок щодо приватності: <a href="mailto:ysobchuk594@gmail.com">ysobchuk594@gmail.com</a>.</p>
 
 <h3>2. Що зберігається на пристрої</h3>
-<p>Застосунок зберігає лише локально, у власній захищеній пам’яті застосунку:</p>
+<p>Застосунок зберігає лише локально<!-- sync --> (крім синхронізації з вашим Google Диском, якщо ви її ввімкнете, — розділ
+5.7)<!-- /sync -->, у власній захищеній пам’яті застосунку:</p>
 <ul>
 <li>бібліотеку: назви, авторів, серії, жанри, обкладинки й шляхи до файлів книг із папок, які ви додали;</li>
 <li>дані читання: позиції, закладки, виділення, стан «читаю / прочитано», статистику швидкості читання;</li>
 <li>налаштування оформлення та читання;</li>
-<li>історію AI-чату по кожній книзі (якщо ви користуєтеся AI), яку можна очистити будь-коли;</li>
+<li>історію AI-чату по кожній книзі (якщо ви користуєтеся AI), яку можна очистити будь-коли;</li><!-- sync -->
+<li>пошту, ім’я й ідентифікатор акаунта Google, якщо ви підключили Google Диск для синхронізації (розділ 5.7);</li><!-- /sync -->
+<li>позначку з Google Play, що вам ще немає 18 років, — лише час останньої такої відповіді, не довше 90 днів (розділ 8);</li>
 <li>кеш обкладинок і конвертованих книг.</li>
 </ul>
 <p>Розробнику ці дані не передаються — крім відповіді AI, на яку ви самі надсилаєте скаргу (розділ 5.3).
 AI-сервісу йде лише те, що названо в розділі 5.1, і лише за вашою дією.
 Дані видаляються разом із застосунком або через «Очистити дані» в системних налаштуваннях.</p>
 <p><strong>Резервне копіювання.</strong> Android може робити резервну копію бази бібліотеки й налаштувань у ваш
-обліковий запис Google засобами системи (Android Auto Backup), якщо ви увімкнули це на пристрої. Копія
+акаунт Google засобами системи (Android Auto Backup), якщо ви увімкнули це на пристрої. Копія
 належить вам і зберігається за правилами Google; розробник доступу до неї не має. Ключі AI, паролі
-каталогів і кеші з копії виключені.</p>
+каталогів, позначка віку з Google Play (розділ 8) і кеші з копії виключені<!-- sync -->, як і акаунт Google Диска, ідентифікатор пристрою й службові дані
+синхронізації<!-- /sync -->.</p>
 
 <h3>3. Доступ до файлів</h3>
 <p>Застосунок не запитує дозволу на всю пам’ять пристрою. Книги й папки ви обираєте самі через системний
 діалог вибору файлів; застосунок бачить лише те, що ви обрали. Файли книг читаються на пристрої, і файл
-книги цілком нікуди не надсилається; уривки, які за вашою дією йдуть AI-сервісу, названо в розділі 5.1. «Видалити книгу» видаляє файл лише після вашого підтвердження. Файл, відкритий «з допомогою» з месенджера чи
+книги цілком нікуди не надсилається<!-- sync --> — крім вашого Google Диска, якщо ви ввімкнете синхронізацію (розділ 5.7)<!-- /sync -->; уривки, які за вашою дією йдуть AI-сервісу, названо в розділі 5.1. «Видалити книгу» видаляє файл лише після вашого підтвердження. Файл, відкритий «з допомогою» з месенджера чи
 іншого застосунку без постійного доступу, застосунок копіює у своє сховище, щоб книга відкривалася й після
 перезапуску. Цю копію, як і будь-яку книгу, можна відкрити в іншому застосунку, надіслати через «Поділитися» чи
 зберегти в теку на свій вибір («Інфо» → «Зберегти копію…») — і без покупки. Файл передається лише на вашу дію і
@@ -99,7 +104,7 @@ AI-сервісу йде лише те, що названо в розділі 5.
 <h3>4. Ключі AI-сервісів</h3>
 <p>Для функцій AI потрібен ваш власний ключ доступу до стороннього сервісу (OpenRouter, Google AI Studio або
 Groq). Ключ зберігається <strong>лише на вашому пристрої</strong>, зашифрований ключем з Android Keystore, не
-потрапляє в резервні копії й ніколи не передається розробнику. Видалити ключ можна в налаштуваннях AI
+потрапляє в резервні копії<!-- sync --> чи на Google Диск<!-- /sync --> й ніколи не передається розробнику. Видалити ключ можна в налаштуваннях AI
 («Відключити») або видаливши застосунок.</p>
 
 <h3>5. Коли дані залишають пристрій</h3>
@@ -111,7 +116,7 @@ Groq). Ключ зберігається <strong>лише на вашому пр
 <ul>
 <li>ваше запитання й історія цього чату — і ваші повідомлення, і відповіді AI (у межах ліміту сервісу): усе, що вже
 надіслано в чаті, зокрема фрагменти й перелік книг, іде з наступними запитаннями, доки ви не очистите чат;</li>
-<li>виділений фрагмент або текст поточної сторінки — до 2000 знаків за раз;</li>
+<li>текст поточної сторінки (у чаті, відкритому не з читалки, — текст біля місця, де ви зупинилися), а якщо ви виділили фрагмент, — цей фрагмент і текст сторінки навколо нього; разом до 2000 знаків за раз;</li>
 <li>дані книги як контекст: назва, автори, серія з номером, мова книги, анотація (до 600 знаків), прогрес читання
 у відсотках, назва поточного розділу й позначка «прочитано», якщо вона є;</li>
 <li>мова, якою відповідати, за налаштуванням AI («Мовою інтерфейсу» — мова застосунку, а за «Як у системі» — мова системи; «Мовою книги» — мова книги, а якщо вона невідома, — мова застосунку; «Мовою запиту» — нічого) і службові правила відповіді застосунку;</li>
@@ -120,7 +125,7 @@ Groq). Ключ зберігається <strong>лише на вашому пр
 анотацій, позицій читання й тексту цих книг.</li>
 </ul>
 <p>Файл книги цілком, шляхи до файлів, нотатки й закладки не надсилаються. У PDF і TXT назва книги — це ім’я файла (у PDF з ім’ям «Автор - Назва» — ще й автор), і саме воно йде як
-назва; так само, якщо назви немає в метаданих EPUB чи FB2. Якщо сервіс чи модель не відповідає або
+назва; так само, якщо назви немає в метаданих книги іншого формату (EPUB, FB2, MOBI, DOCX тощо) чи коміксу CBZ. Якщо сервіс чи модель не відповідає або
 відмовляє, той самий запит іде іншій моделі чи наступному з підключених вами сервісів. Якщо запитання не дійшло через
 ліміт сервісу, а ви підключили ще один, застосунок один раз сам надсилає те саме запитання туди. Під час підключення
 сервісу застосунок перевіряє ключ коротким тестовим запитом без даних книги. Якщо підключено OpenRouter, застосунок
@@ -158,6 +163,13 @@ Lektury (wolnelektury.pl) і Ebooks libres et gratuits (ebooksgratuits.com); к�
 <p>Книги вбудованих каталогів і умови користування ними — від самих бібліотек. Строки авторського права в країнах
 різні, тож перевірте, чи книга вільна там, де ви. За право на книги з каталогів і файлів, які ви додаєте самі,
 відповідаєте ви. Правовласникам: <a href="mailto:ysobchuk594@gmail.com">ysobchuk594@gmail.com</a>.</p>
+<p><strong>Стаття за посиланням.</strong> Коли ви ділитеся з ReaderNew посиланням на веб-сторінку (кнопкою «Поділитися» в браузері чи іншому застосунку),
+застосунок один раз завантажує цю сторінку з її сайту — лише через HTTPS; на незахищену адресу запит не йде. Сайт
+(і сайти, куди він переадресовує) отримує звичайний запит: адресу сторінки, IP-адресу вашого пристрою й назву
+застосунку з номером версії (заголовок User-Agent); cookies, паролі й інші дані з браузера не надсилаються. Із
+завантаженої сторінки застосунок лишає текст статті й зберігає його на пристрої як книгу разом з адресою сторінки, щоб не завантажувати її вдруге; картинки, скрипти й інші
+файли сторінки не завантажуються. Повторне «Поділитися» тим самим посиланням відкриває збережену статтю, поки вона в бібліотеці, без нового
+запиту. Розробник не є стороною цього обміну.</p>
 <p><strong>5.5. Переклад і озвучування.</strong> Переклад виконується на пристрої (ML Kit). При першому перекладі на
 нову мову з серверів Google завантажується мовна модель — застосунок попереджає про розмір і просить
 підтвердити; сам текст на сервер не надсилається. Бібліотека Google ML Kit, яка виконує переклад, під час роботи надсилає Google технічну діагностику: виробника, модель і
@@ -174,14 +186,70 @@ Google: платіжні дані (картку, рахунок) обробля�
 Google Play застосунок отримує лише токен покупки — підтвердження, що її оплачено, — і зберігає його на
 пристрої разом із датою початку пробного періоду, щоб покупка працювала без мережі. Під час запуску з мережею
 застосунок питає Google Play, чи покупка досі чинна (наприклад, після повернення коштів). Покупка прив’язана
-до вашого облікового запису Google, тож на іншому пристрої її відновлює кнопка «Відновити покупку».</p>
+до вашого акаунта Google, тож на іншому пристрої її відновлює кнопка «Відновити покупку».</p>
+<!-- sync -->
+<p><strong>5.7. Синхронізація з Google Диском — лише якщо ви її ввімкнете.</strong> Синхронізація вимкнена, доки ви
+самі не підключите Google Диск у «Налаштування → Синхронізація». Тоді між вашими пристроями з тим самим акаунтом
+Google через <strong>ваш власний Google Диск</strong> переносяться стан читання й книги. Сервера розробника в цьому
+обміні немає: розробник цих даних не отримує й не бачить.</p>
+<p>Що зберігається на Диску:</p>
+<ul>
+<li>у прихованій теці застосунку на вашому Диску (її бачить лише ReaderNew — не ви в Диску й не інші застосунки) —
+файл стану кожного вашого пристрою: позиції й прогрес читання, закладки й виділення з нотатками — кожне місце з назвою
+розділу й коротким уривком тексту книги біля нього (у виділення — і сам виділений текст); стан «читаю / прочитано»,
+позначки «Улюблені» й «Хочу прочитати», оцінки, ваші правки в «Інфо», швидкість аудіокниг, налаштування читання (крім
+тих, що свої на кожному пристрої, як-от яскравість) і ваші профілі; про кожну книгу — відбиток вмісту файла (SHA-256; в
+аудіокниги — від імен і розмірів її файлів), щоб упізнати ту саму книгу на іншому пристрої, а також назва, автори,
+формат і розмір, щоб показати її там; а ще випадковий ідентифікатор пристрою, створений застосунком, назва пристрою
+(модель чи ваша назва) і версія застосунку — щоб розрізняти ваші пристрої;</li>
+<li>у видимій теці «ReaderNew» у вашому «Моєму диску» — файли книг, які вивантажує застосунок (усіх форматів, крім
+аудіокниг): їх можна відкрити чи скачати й без ReaderNew.</li>
+</ul>
+<p>Не синхронізуються: ключі AI, логіни й паролі та список онлайн-каталогів, історія AI-чату, папки бібліотеки й файли
+аудіокниг (лише їхній стан).</p>
+<p><strong>Доступ до Диска.</strong> Під час підключення Google просить вашої згоди на дві області доступу:
+<code>drive.appdata</code> (прихована тека застосунку — для стану) і <code>drive.file</code> (лише файли, які створив
+чи відкрив сам ReaderNew, — для книг). Інших ваших файлів на Диску застосунок не бачить і не змінює; доступу до всього
+Диска, пошти, контактів чи інших даних акаунта він не просить. Пошту, ім’я й ідентифікатор вашого акаунта Google
+застосунок отримує від Google Диска і зберігає лише на пристрої (поза резервною копією Android), щоб показати, який
+акаунт підключено, і просити доступ саме до нього; нікуди їх не надсилає. Ключ доступу (токен) видають сервіси Google
+Play; застосунок тримає його лише в пам’яті й ніде не записує.</p>
+<p><strong>Хто має доступ.</strong> Дані лежать у вашому акаунті Google: їх зберігає Google за умовами Google Диска й
+своєю <a href="https://policies.google.com/privacy">політикою конфіденційності</a>, і вони займають місце у вашому
+сховищі Google. Доступ до них маєте ви і ReaderNew на ваших пристроях, де ви підключили Диск. Передача — лише
+шифрованим з’єднанням (HTTPS). Розробник цих даних не отримує. ReaderNew їх не продає, не використовує для реклами й сам
+нікому не передає, а дані, отримані через Google Workspace API (Google Drive API), не використовує для розробки,
+покращення чи навчання загальних (неперсоналізованих) моделей AI чи машинного навчання. Єдиний виняток — ваша власна
+дія: книга, скачана з Диска, на пристрої така сама, як інші, і якщо ви питаєте AI про неї, підключеному вами
+AI-сервісу йде те, що названо в розділі 5.1, — текст сторінки й виділений фрагмент, якщо він є, а в чаті, відкритому
+не з читалки, — текст біля місця, де ви зупинилися. Цей сервіс обробляє надіслане за своїми умовами, і деякі
+безкоштовні моделі можуть навчатися на ньому (розділ 5.1). Якщо ви цього не хочете, не питайте AI про такі книги або
+підключіть сервіс, який не навчається на запитах.</p>
+<p>Використання й передача ReaderNew будь-якому іншому застосунку інформації, отриманої з Google API, відповідають
+<a href="https://developers.google.com/terms/api-services-user-data-policy">Правилам щодо даних користувачів сервісів
+Google API</a> (Google API Services User Data Policy), зокрема вимогам обмеженого використання (Limited Use).</p>
+<p><strong>Як вимкнути й видалити.</strong></p>
+<ul>
+<li>«Відключити» в «Налаштування → Синхронізація» відкликає доступ ReaderNew до вашого Диска на всіх пристроях із цим
+акаунтом. Файли на Диску й дані на пристрої лишаються.</li>
+<li>«Видалити дані ReaderNew з Диска» там само видаляє з Диска стан ваших пристроїв, а з окремою позначкою — і теку
+книг.</li>
+<li>Доступ можна відкликати й у налаштуваннях акаунта Google, у розділі
+<a href="https://myaccount.google.com/connections">сторонніх застосунків і сервісів</a>, а в налаштуваннях Google
+Диска, у списку підключених застосунків, — від’єднати ReaderNew від Диска й видалити його приховані дані. Теку «ReaderNew» з
+книгами ви видаляєте в Диску, як будь-яку свою.</li>
+<li>Синхронізація ніколи не видаляє файлів книг на вашому пристрої. Без покупки «Відкрити все назавжди» після
+пробного періоду вона зупиняється, нічого не видаляючи.</li>
+</ul>
+<!-- /sync -->
 
 <h3>6. Чого застосунок не робить</h3>
 <ul>
 <li>Не має власної аналітики, не передає розробнику статистику використання й не використовує рекламних
 ідентифікаторів (технічна діагностика ML Kit для Google — розділ 5.5).</li>
 <li>Не показує реклами.</li>
-<li>Не вимагає реєстрації чи облікового запису.</li>
+<li>Не вимагає реєстрації чи облікового запису<!-- sync --> (для синхронізації потрібен ваш акаунт Google, але облікового запису в
+ReaderNew немає)<!-- /sync -->.</li>
 <li>Не отримує доступу до контактів, місцезнаходження, камери, мікрофона, фінансових даних.</li>
 </ul>
 <p><strong>Звіти про збої.</strong> Застосунок не збирає звітів про збої сам. Якщо на вашому пристрої увімкнено
@@ -191,7 +259,7 @@ Google Play застосунок отримує лише токен покупк
 <h3>7. Дозволи Android</h3>
 <table>
 <tr><th>Дозвіл</th><th>Для чого</th></tr>
-<tr><td>Інтернет</td><td>AI-запити, OPDS-каталоги, завантаження книг і мовних моделей перекладу</td></tr>
+<tr><td>Інтернет</td><td>AI-запити, OPDS-каталоги<!-- sync -->, синхронізація з Google Диском<!-- /sync -->, завантаження книг і мовних моделей перекладу</td></tr>
 <tr><td>Сповіщення</td><td>прогрес і завершення завантажень з онлайн-каталогів</td></tr>
 <tr><td>Фонова служба відтворення</td><td>аудіокниги й озвучування книги при згорнутому застосунку</td></tr>
 <tr><td>Оплата в Google Play</td><td>разова покупка «Відкрити все назавжди» (розділ 5.6)</td></tr>
@@ -201,11 +269,24 @@ Google Play застосунок отримує лише токен покупк
 <h3>8. Вік</h3>
 <p>Застосунок призначений для осіб від 18 років, зокрема через умови сторонніх AI-сервісів. Функції AI
 вмикаються тільки після підтвердження віку.</p>
+<p><strong>Вік із Google Play.</strong> Закони деяких країн і штатів вимагають, щоб застосунок брав вік користувача в магазину
+застосунків. Тому, коли відкривається екран застосунку, він питає Google Play на пристрої (Play Age Signals), чи
+передає Google Play вік у вашому регіоні обов’язково, і лише там — ваш віковий діапазон; у запиті застосунок нічого
+про вас не передає. Як Google Play визначає вік, вирішує Google за своїми правилами й політикою конфіденційності.
+Відповідь потрібна тільки для одного: якщо Google Play повідомляє, що вам ще немає 18 років або що ваш обліковий запис
+під наглядом батьків, застосунок вимикає AI-помічника й скарги на відповіді AI; ключі AI, історія чатів і решта
+застосунку лишаються. Сама відповідь зберігається в пам’яті лише до закриття застосунку. На пристрої лишається тільки
+час останньої відповіді «до 18» — щоб AI був вимкнений і тоді, коли Google Play на якомусь запуску не відповів. Цей
+запис діє 90 днів від останньої такої відповіді й видаляється раніше, щойно Google Play відповість «18+» або що у
+вашому регіоні вік не передається обов’язково. Віковий діапазон, дата народження й ідентифікатори не зберігаються;
+запис не потрапляє в резервну копію, експорт і синхронізацію й нікуди не надсилається. Застосунок нікому не передає
+ваш вік і не використовує його ні для чого іншого.</p>
 
 <h3>9. Ваші права</h3>
 <p>Усі дані застосунку знаходяться у вас: їх можна переглянути, експортувати (дані читання — у файл JSON з
 налаштувань), очистити або видалити разом із застосунком; історію AI-чату книги видаляє «Очистити» в чаті (для всіх
-книг одразу — пункт у налаштуваннях AI). Надіслане AI-сервісу зберігається, якщо зберігається, у вашому обліковому
+книг одразу — пункт у налаштуваннях AI)<!-- sync -->; дані синхронізації на вашому Google Диску — «Видалити дані ReaderNew з
+Диска» чи сам Google Диск (розділ 5.7)<!-- /sync -->. Надіслане AI-сервісу зберігається, якщо зберігається, у вашому обліковому
 записі в цьому сервісі й видаляється за його правилами. Розробник не зберігає ваших персональних даних, тому запити
 на доступ чи видалення стосуються лише скарг на AI (розділ 5.3): напишіть на адресу з розділу 1 і вкажіть приблизний
 час скарги й текст відповіді (ідентифікаторів у скарзі немає, тож інакше її не знайти) — і її буде видалено. Ви маєте право подати скаргу до органу захисту даних своєї країни.</p>
@@ -218,18 +299,19 @@ Google Play застосунок отримує лише токен покупк
 <!-- ================================ ENGLISH ================================ -->
 <article data-lang="en" lang="en">
 <h2 style="margin-top:1rem">Privacy Policy</h2>
-<p class="meta">Effective: 27 October 2026 · Last updated: 25 November 2026</p>
+<p class="meta">Effective: 27 October 2026 · Last updated: 17 December 2026</p>
 
 <div class="summary">
 <p>In short: the developer of the ReaderNew app for Android <strong>does not collect data about you</strong>; the developer only receives the reports on AI answers that you
 send yourself (section 5.3) and anonymized crash statistics from Google Play (section 6). The app has no ads or
-analytics of its own and needs no account, and your books, library and reading data are stored on the device.
+analytics of its own and needs no account, and your books, library and reading data are stored on the device<!-- sync --> —
+and, if you turn on sync yourself, in your own Google Drive too (5.7)<!-- /sync -->.
 Data leaves the device in these cases, each described below: the AI service you connected yourself — your
 questions with a text passage and book details, and also service requests without book data (5.1); a report on
-an AI answer (5.3); an online book catalog (5.4); translation — the Google ML Kit library sends Google technical
-diagnostics (5.5); Google Play — the purchase and purchase checks (5.6). In addition, Android itself may make a
+an AI answer (5.3); an online book catalog or a web page you share with the app (5.4); translation — the Google ML Kit library sends Google technical
+diagnostics (5.5); Google Play — the purchase and purchase checks (5.6)<!-- sync -->; your Google Drive — sync, if you turn it on (5.7)<!-- /sync -->. In addition, Android itself may make a
 backup to your Google account (section 2) and pass anonymized crash reports to Google Play (section 6). In Google
-Play terms, sending data to an AI service and the ML Kit diagnostics count as data "collected" by the app, and
+Play terms, sending data to an AI service<!-- sync -->, Drive sync<!-- /sync --> and the ML Kit diagnostics count as data "collected" by the app, and
 they are marked that way in the Data safety section of the app's Google Play page.</p>
 </div>
 
@@ -238,25 +320,28 @@ they are marked that way in the Data safety section of the app's Google Play pag
 Privacy contact: <a href="mailto:ysobchuk594@gmail.com">ysobchuk594@gmail.com</a>.</p>
 
 <h3>2. What is stored on the device</h3>
-<p>The app stores the following only locally, in its own protected app storage:</p>
+<p>The app stores the following only locally<!-- sync --> (except Google Drive sync, if you turn it
+on — section 5.7)<!-- /sync -->, in its own protected app storage:</p>
 <ul>
 <li>your library: titles, authors, series, genres, covers and paths to book files in the folders you added;</li>
 <li>reading data: positions, bookmarks, highlights, reading / finished status, reading-speed statistics;</li>
 <li>appearance and reading settings;</li>
-<li>the AI chat history for each book (if you use AI), which you can clear at any time;</li>
+<li>the AI chat history for each book (if you use AI), which you can clear at any time;</li><!-- sync -->
+<li>the e-mail address, name and ID of your Google account, if you connected Google Drive for sync (section 5.7);</li><!-- /sync -->
+<li>a note from Google Play that you are under 18 — only the time of its last such answer, kept for no more than 90 days (section 8);</li>
 <li>caches of covers and converted books.</li>
 </ul>
 <p>This data is not sent to the developer, except the AI answer you report yourself (section 5.3).
 An AI service receives only what section 5.1 lists, and only on your action. The data is deleted together with the app or through "Clear data" in the system settings.</p>
 <p><strong>Backup.</strong> Android may back up the library database and settings to your Google account using
 the system backup (Android Auto Backup) if you have enabled it on the device. The backup is yours and is kept
-under Google's rules; the developer has no access to it. AI keys, catalogue passwords and caches are excluded
-from the backup.</p>
+under Google's rules; the developer has no access to it. AI keys, catalogue passwords, the Google Play age note (section 8) and caches are excluded
+from the backup<!-- sync -->, as are the Google Drive account, the device identifier and sync service data<!-- /sync -->.</p>
 
 <h3>3. File access</h3>
 <p>The app does not request access to all storage on the device. You choose books and folders yourself through
 the system file picker; the app sees only what you selected. Book files are read on the device, and a book
-file is never uploaded as a whole; the passages sent to an AI service on your action are listed in section 5.1. "Delete book" removes a file only after your confirmation. A file opened with ReaderNew from a
+file is never uploaded as a whole<!-- sync -->, except to your Google Drive if you turn on sync (section 5.7)<!-- /sync -->; the passages sent to an AI service on your action are listed in section 5.1. "Delete book" removes a file only after your confirmation. A file opened with ReaderNew from a
 messenger or another app without lasting access is copied into the app's storage, so the book still opens after a
 restart. Like any book, this copy can be opened in another app, sent with "Share" or saved to a folder of your choice
 (Info → "Save a copy…"), with or without a purchase. A file is passed on only on your action and only to the app you
@@ -265,7 +350,7 @@ pick.</p>
 <h3>4. AI service keys</h3>
 <p>AI features need your own access key for a third-party service (OpenRouter, Google AI Studio or Groq). The
 key is stored <strong>only on your device</strong>, encrypted with a key from the Android Keystore, is excluded
-from backups and is never sent to the developer. You can remove it in the AI settings ("Disconnect") or by
+from backups<!-- sync --> and from Google Drive<!-- /sync --> and is never sent to the developer. You can remove it in the AI settings ("Disconnect") or by
 uninstalling the app.</p>
 
 <h3>5. When data leaves the device</h3>
@@ -278,7 +363,7 @@ service you connected with your own key:</p>
 <li>your question and the history of this chat, both your messages and the AI's answers (within the service's
 limit): everything already sent in the chat, including passages and book lists, goes with later questions until
 you clear the chat;</li>
-<li>the selected passage or the text of the current page, up to 2,000 characters at a time;</li>
+<li>the text of the current page (in a chat opened outside the reader, the text around where you stopped reading) or, if you selected a passage, that passage and the page text around it, up to 2,000 characters in total at a time;</li>
 <li>book details as context: title, authors, series with number, book language, annotation (up to 600
 characters), reading progress as a percentage, the current chapter title and whether the book is marked as
 finished;</li>
@@ -288,7 +373,7 @@ genres and a list of up to 40 other books in your library: titles, authors, seri
 reading status (finished, reading), without annotations, reading positions or the text of those books.</li>
 </ul>
 <p>The whole book file, file paths, notes and bookmarks are never sent. For PDF and TXT files, the book title is the file name (for a PDF named "Author - Title", the author too), and
-that is what is sent as the title; the same applies when an EPUB or FB2 file has no title in its metadata. If a service or model does not answer or
+that is what is sent as the title; the same applies when a book in another format (EPUB, FB2, MOBI, DOCX and so on) or a CBZ comic has no title in its metadata. If a service or model does not answer or
 refuses, the same request goes to another model or to the next service you connected. If a question failed because
 of a service's limit and you then connect another service, the app sends that same question there once on its own.
 When you connect a service, the app checks the key with a short test request without any book data. If OpenRouter
@@ -325,6 +410,13 @@ exchange.</p>
 <p>Books in the built-in catalogues and their terms of use come from the libraries themselves. Copyright terms differ
 between countries, so check that a book is free where you live. For catalogues and files you add yourself, you are
 responsible for the rights to those books. Rights holders: <a href="mailto:ysobchuk594@gmail.com">ysobchuk594@gmail.com</a>.</p>
+<p><strong>Articles from a link.</strong> When you share a link to a web page with ReaderNew (with the Share button in a browser or another app), the app
+downloads that page from its website once — over HTTPS only; no request goes to an insecure address. The website
+(and any website it redirects to) receives an ordinary request: the page address, your device's IP address and the
+app's name with its version number (the User-Agent header); no cookies, passwords or other browser data are sent.
+From the downloaded page the app keeps the article text and stores it on the device as a book, together with the page address so it isn't downloaded twice; the page's images,
+scripts and other files are not downloaded. Sharing the same link again opens the saved article, while it is in your library, without a new
+request. The developer is not a party to this exchange.</p>
 <p><strong>5.5. Translation and read-aloud.</strong> Translation runs on the device (ML Kit). The first time you
 translate into a new language, a language model is downloaded from Google's servers; the app warns about the
 size and asks for confirmation. The text itself is not sent to the server. The Google ML Kit library that performs translation sends Google technical diagnostics while it works: the device
@@ -344,13 +436,68 @@ the purchase is paid — and keeps it on the device together with the trial star
 offline. When started with a network connection, the app asks Google Play whether the purchase is still valid
 (for example, after a refund). The purchase is tied to your Google account; on another device the "Restore
 purchase" button brings it back.</p>
+<!-- sync -->
+<p><strong>5.7. Google Drive sync, only if you turn it on.</strong> Sync is off until you connect Google Drive
+yourself in "Settings → Sync". Then your reading state and books move between your devices with the same Google
+account through <strong>your own Google Drive</strong>. There is no developer server in this exchange: the developer
+neither receives nor sees this data.</p>
+<p>What is stored in Drive:</p>
+<ul>
+<li>in the app's hidden folder in your Drive (only ReaderNew sees it — not you in Drive and not other apps): a state
+file for each of your devices with reading positions and progress, bookmarks and highlights with notes — each place
+with its chapter title and a short excerpt of the book text around it (for a highlight, the highlighted text too);
+reading / finished status, the Favorites and Want to read marks, ratings, your edits in "Info", audiobook speed,
+reading settings (except those kept per device, such as brightness) and your profiles; for each book, a fingerprint of
+the file contents (SHA-256; for an audiobook, of its file names and sizes) to recognise the same book on another
+device, plus its title, authors, format and size to show it there; and a random device identifier created by the app,
+the device name (the model or a name you gave it) and the app version, to tell your devices apart;</li>
+<li>in the visible "ReaderNew" folder in your "My Drive": the book files the app uploads (all formats except
+audiobooks); you can open or download them without ReaderNew too.</li>
+</ul>
+<p>Not synced: AI keys, catalogue logins, passwords and the catalogue list, AI chat history, library folders and
+audiobook files (only their state).</p>
+<p><strong>Drive access.</strong> When you connect, Google asks for your consent to two access scopes:
+<code>drive.appdata</code> (the app's hidden folder, for the state) and <code>drive.file</code> (only files that
+ReaderNew itself created or opened, for books). The app does not see or change any other files in your Drive, and it
+does not ask for access to your whole Drive, mail, contacts or other account data. The app gets the e-mail address,
+name and ID of your Google account from Google Drive and keeps them only on the device (outside the Android backup),
+to show which account is connected and to request access for that account; it sends them nowhere. The access token
+comes from Google Play services; the app keeps it in memory only and never stores it.</p>
+<p><strong>Who has access.</strong> The data is in your Google account: Google stores it under the Google Drive terms
+and its <a href="https://policies.google.com/privacy">privacy policy</a>, and it uses your Google storage. You and
+ReaderNew on the devices where you connected Drive have access to it. It is transferred only over an encrypted
+connection (HTTPS). The developer does not receive this data. ReaderNew does not sell it, does not use it for
+advertising and does not pass it to anyone on its own, and it does not use data obtained through Google Workspace APIs
+(the Google Drive API) to develop, improve or train generalized (non-personalized) AI or machine learning models. The
+only exception is your own action: a book downloaded from Drive is the same as any other book on the device, and if
+you ask AI about it, the AI service you connected gets what section 5.1 lists: the page text and your selection, if
+any, or, in a chat opened outside the reader, the text around where you stopped reading. That service processes what
+it receives under its own terms, and some free models may use it for training (section 5.1). If you do not want this,
+do not ask AI about such books, or connect a service that does not train on requests.</p>
+<p>ReaderNew's use and transfer to any other app of information received from Google APIs will adhere to the
+<a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>,
+including the Limited Use requirements.</p>
+<p><strong>How to turn it off and delete the data.</strong></p>
+<ul>
+<li>"Disconnect" in "Settings → Sync" revokes ReaderNew's access to your Drive on all devices with this account. The
+files in Drive and the data on the device stay.</li>
+<li>"Delete ReaderNew data from Drive" in the same place deletes your devices' state from Drive and, with a separate
+checkbox, the books folder too.</li>
+<li>You can also revoke access in your Google account settings, in the
+<a href="https://myaccount.google.com/connections">third-party apps and services</a> section, and in the Google Drive
+settings, in the list of connected apps, disconnect ReaderNew from Drive and delete its hidden data. You delete the "ReaderNew" books
+folder in Drive like any folder of yours.</li>
+<li>Sync never deletes book files on your device. Without the "Unlock everything forever" purchase it stops after the
+trial period, deleting nothing.</li>
+</ul>
+<!-- /sync -->
 
 <h3>6. What the app does not do</h3>
 <ul>
 <li>It has no analytics of its own, sends no usage statistics to the developer and uses no advertising
 identifiers (ML Kit technical diagnostics for Google — section 5.5).</li>
 <li>It shows no ads.</li>
-<li>It requires no registration or account.</li>
+<li>It requires no registration or account<!-- sync --> (sync needs your Google account, but there is no ReaderNew account)<!-- /sync -->.</li>
 <li>It does not access contacts, location, camera, microphone or financial data.</li>
 </ul>
 <p><strong>Crash reports.</strong> The app does not collect crash reports itself. If diagnostics sharing is
@@ -360,7 +507,7 @@ under Google's rules.</p>
 <h3>7. Android permissions</h3>
 <table>
 <tr><th>Permission</th><th>Purpose</th></tr>
-<tr><td>Internet</td><td>AI requests, OPDS catalogues, downloading books and translation language models</td></tr>
+<tr><td>Internet</td><td>AI requests, OPDS catalogues<!-- sync -->, Google Drive sync<!-- /sync -->, downloading books and translation language models</td></tr>
 <tr><td>Notifications</td><td>progress and completion of downloads from online catalogues</td></tr>
 <tr><td>Foreground media playback service</td><td>audiobooks and reading aloud while the app is in the background</td></tr>
 <tr><td>Google Play billing</td><td>the one-time "Unlock everything forever" purchase (section 5.6)</td></tr>
@@ -370,11 +517,24 @@ under Google's rules.</p>
 <h3>8. Age</h3>
 <p>The app is intended for people aged 18 and over, in particular because of the terms of third-party AI
 services. AI features are enabled only after age confirmation.</p>
+<p><strong>Age from Google Play.</strong> The laws of some countries and states require apps to obtain the user's age from the
+app store. So when an app screen opens, the app asks Google Play on the device (Play Age Signals) whether Google Play
+shares age on a mandatory basis in your region, and only there asks for your age range; the request itself contains
+nothing about you. How Google Play determines your age is up to Google, under its own terms and privacy policy. The
+answer is used for one thing only: if Google Play reports that you are under 18 or that your account is supervised
+by a parent, the app turns off the AI assistant and AI answer reports; your AI keys, chat history and the rest of the
+app stay. The answer itself is kept in memory only until the app is closed. The only thing left on the device is the
+time of the last "under 18" answer, so that AI stays off even when Google Play does not respond on some launch. This
+record lasts 90 days from the last such answer and is deleted sooner as soon as Google Play answers "18+" or that age
+is not shared on a mandatory basis in your region. Your age range, date of birth and identifiers are not stored; the
+record is not included in backups, export or sync and is not sent anywhere. The app does not share your age with
+anyone and does not use it for anything else.</p>
 
 <h3>9. Your rights</h3>
 <p>All app data is in your hands: you can view it, export it (reading data to a JSON file from the settings),
 clear it or delete it together with the app; a book's AI chat history is deleted with Clear in the chat (for all books
-at once, with the item in the AI settings). What was sent to an AI service is kept, if at all, in your account with
+at once, with the item in the AI settings)<!-- sync -->; sync data in your Google Drive is deleted with "Delete ReaderNew data
+from Drive" or in Google Drive itself (section 5.7)<!-- /sync -->. What was sent to an AI service is kept, if at all, in your account with
 that service and is deleted under its rules. The developer keeps no personal data about you, so access or deletion
 requests apply only to AI answer reports (section 5.3): write to the address in section 1 and give the approximate
 time of the report and the answer text (reports carry no identifiers, so there is no other way to find yours), and it
