@@ -51,7 +51,7 @@
 <!-- ============================== УКРАЇНСЬКА ============================== -->
 <article data-lang="uk" class="active" lang="uk">
 <h2 style="margin-top:1rem">Політика конфіденційності</h2>
-<p class="meta">Чинна з: 27 жовтня 2026 · Остання зміна: 17 грудня 2026</p>
+<p class="meta">Чинна з: 27 жовтня 2026 · Остання зміна: 25 грудня 2026</p>
 
 <div class="summary">
 <p>Коротко: розробник застосунку ReaderNew для Android <strong>не збирає даних про вас</strong> — йому надходять лише скарги на відповіді AI, які ви надсилаєте самі (розділ 5.3), і
@@ -61,9 +61,10 @@
 пристрій у таких випадках, і про кожен нижче: AI-сервіс, який ви підключили самі, — ваші запитання з уривком
 тексту й даними книги, а також службові запити без даних книги (5.1); скарга на відповідь AI (5.3);
 онлайн-каталог книг чи сторінка, якою ви поділилися із застосунком (5.4); переклад — бібліотека Google ML Kit надсилає Google технічну діагностику (5.5);
-Google Play — покупка й перевірка покупки (5.6)<!-- sync -->; ваш Google Диск — синхронізація, якщо ви її ввімкнете (5.7)<!-- /sync -->. Крім того, сам Android може робити резервну копію у ваш
+Google Play — покупка й перевірка покупки (5.6)<!-- sync -->; ваш Google Диск — синхронізація, якщо ви її ввімкнете (5.7)<!-- /sync --><!-- openlibrary -->;
+Open Library — назва, автор і мова книжки, для якої ви самі шукаєте обкладинку й опис (5.8)<!-- /openlibrary -->. Крім того, сам Android може робити резервну копію у ваш
 акаунт Google (розділ 2) і передавати Google Play знеособлені звіти про збої (розділ 6). У термінах
-Google Play надсилання даних AI-сервісу<!-- sync -->, синхронізація з Диском<!-- /sync --> й діагностика ML Kit — це «збирання» даних застосунком; так їх і
+Google Play надсилання даних AI-сервісу<!-- sync -->, синхронізація з Диском<!-- /sync --><!-- openlibrary -->, пошук в Open Library<!-- /openlibrary --> й діагностика ML Kit — це «збирання» даних застосунком; так їх і
 позначено в розділі «Безпека даних» на сторінці застосунку в Google Play.</p>
 </div>
 
@@ -81,7 +82,8 @@ Google Play надсилання даних AI-сервісу<!-- sync -->, си
 <li>історію AI-чату по кожній книзі (якщо ви користуєтеся AI), яку можна очистити будь-коли;</li><!-- sync -->
 <li>пошту, ім’я й ідентифікатор акаунта Google, якщо ви підключили Google Диск для синхронізації (розділ 5.7);</li><!-- /sync -->
 <li>позначку з Google Play, що вам ще немає 18 років, — лише час останньої такої відповіді, не довше 90 днів (розділ 8);</li>
-<li>кеш обкладинок і конвертованих книг.</li>
+<!-- openlibrary --><li>обкладинки й описи, які ви взяли з Open Library, і вашу згоду на такий пошук (розділ 5.8);</li>
+<!-- /openlibrary --><li>кеш обкладинок і конвертованих книг.</li>
 </ul>
 <p>Розробнику ці дані не передаються — крім відповіді AI, на яку ви самі надсилаєте скаргу (розділ 5.3).
 AI-сервісу йде лише те, що названо в розділі 5.1, і лише за вашою дією.
@@ -90,7 +92,7 @@ AI-сервісу йде лише те, що названо в розділі 5.
 акаунт Google засобами системи (Android Auto Backup), якщо ви увімкнули це на пристрої. Копія
 належить вам і зберігається за правилами Google; розробник доступу до неї не має. Ключі AI, паролі
 каталогів, позначка віку з Google Play (розділ 8) і кеші з копії виключені<!-- sync -->, як і акаунт Google Диска, ідентифікатор пристрою й службові дані
-синхронізації<!-- /sync -->.</p>
+синхронізації<!-- /sync --><!-- openlibrary -->, і взяті з Open Library обкладинки й описи<!-- /openlibrary -->.</p>
 
 <h3>3. Доступ до файлів</h3>
 <p>Застосунок не запитує дозволу на всю пам’ять пристрою. Книги й папки ви обираєте самі через системний
@@ -121,7 +123,8 @@ Groq). Ключ зберігається <strong>лише на вашому пр
 у відсотках, назва поточного розділу й позначка «прочитано», якщо вона є;</li>
 <li>мова, якою відповідати, за налаштуванням AI («Мовою інтерфейсу» — мова застосунку, а за «Як у системі» — мова системи; «Мовою книги» — мова книги, а якщо вона невідома, — мова застосунку; «Мовою запиту» — нічого) і службові правила відповіді застосунку;</li>
 <li>для порад меню ★ («Схожі книги», «Порада за смаком», «Наступна книга серії») — ще жанри поточної книги й перелік
-до 40 інших книг вашої бібліотеки: назви, автори, серія з номером, жанри й стан читання («прочитано», «читаю»), без
+до 40 інших книг вашої бібліотеки: назви, автори, серія з номером, жанри й стан читання («прочитано», «читаю»), а для
+«Поради за смаком» — ще й ваші оцінки та позначки «Улюблені» й «Хочу прочитати» цих книг і поточної; без
 анотацій, позицій читання й тексту цих книг.</li>
 </ul>
 <p>Файл книги цілком, шляхи до файлів, нотатки й закладки не надсилаються. У PDF і TXT назва книги — це ім’я файла (у PDF з ім’ям «Автор - Назва» — ще й автор), і саме воно йде як
@@ -160,6 +163,8 @@ Lektury (wolnelektury.pl) і Ebooks libres et gratuits (ebooksgratuits.com); к�
 пароль каталогу, якщо потрібні, зберігаються зашифрованими лише на пристрої. Розробник не є стороною цього
 обміну.</p>
 <p>З’єднання з каталогом зашифроване (HTTPS). Виняток — каталог, який ви самі додали з адресою <code>http://</code> і підтвердили в діалозі «Незахищене з’єднання»: з ним адреса, логін, пароль і книги передаються відкрито, і їх може побачити чи підмінити будь-хто в тій самій мережі чи на шляху до сервера. Вбудовані каталоги й завантаження за прямим посиланням — лише через HTTPS.</p>
+<p>Завантажена книга зберігається у сховищі застосунку, а якщо ви обрали теку — у ній; зі сховища вона зникає разом із
+застосунком і в резервну копію Android не входить.</p>
 <p>Книги вбудованих каталогів і умови користування ними — від самих бібліотек. Строки авторського права в країнах
 різні, тож перевірте, чи книга вільна там, де ви. За право на книги з каталогів і файлів, які ви додаєте самі,
 відповідаєте ви. Правовласникам: <a href="mailto:ysobchuk594@gmail.com">ysobchuk594@gmail.com</a>.</p>
@@ -243,6 +248,25 @@ Google API</a> (Google API Services User Data Policy), зокрема вимог
 </ul>
 <!-- /sync -->
 
+<!-- openlibrary -->
+<p><strong>5.8. Обкладинка й опис з Open Library — лише за вашою дією.</strong> Для книжки без обкладинки чи опису в
+«Інфо» є дія «Знайти обкладинку й опис». Вона шукає в Open Library (openlibrary.org) — відкритому каталозі некомерційної
+бібліотеки Internet Archive (США). Перед першим пошуком застосунок пояснює, що саме піде, і просить вашої згоди; без неї
+запиту немає. Відкликати згоду можна там само — «Відкликати згоду» внизу вікна пошуку, а вже взяті обкладинка й опис при
+цьому лишаються. Сам, у фоні чи для всієї бібліотеки застосунок нічого не шукає.</p>
+<p><strong>Що надсилається.</strong> Коли ви натискаєте «Шукати», — назва й автор з полів, які ви бачите й можете
+виправити, і мова книжки, якщо її вказано у файлі. Далі — номери знайдених книжок і обкладинок у каталозі, щоб показати
+їх вам і завантажити вибране. Як будь-який сайт, сервер бачить IP-адресу вашого пристрою, а також назву й версію
+застосунку (заголовок User-Agent). Файл книги, її текст, решта бібліотеки, прогрес читання, пошта чи ідентифікатори
+пристрою не надсилаються. З’єднання — лише шифроване (HTTPS).</p>
+<p><strong>Хто отримує.</strong> Internet Archive — за своїми
+<a href="https://archive.org/about/terms">умовами й політикою конфіденційності</a>. Обкладинки можуть надходити з його
+серверів archive.org. Розробник не є стороною цього обміну й цих даних не отримує.</p>
+<p><strong>Що лишається на пристрої.</strong> Обкладинка й опис, які ви взяли, і посилання на сторінку книжки в каталозі.
+Вони не входять у резервну копію Android<!-- sync --> і не синхронізуються<!-- /sync -->; прибрати їх можна там само —
+«Прибрати взяте».</p>
+<!-- /openlibrary -->
+
 <h3>6. Чого застосунок не робить</h3>
 <ul>
 <li>Не має власної аналітики, не передає розробнику статистику використання й не використовує рекламних
@@ -259,8 +283,8 @@ ReaderNew немає)<!-- /sync -->.</li>
 <h3>7. Дозволи Android</h3>
 <table>
 <tr><th>Дозвіл</th><th>Для чого</th></tr>
-<tr><td>Інтернет</td><td>AI-запити, OPDS-каталоги<!-- sync -->, синхронізація з Google Диском<!-- /sync -->, завантаження книг і мовних моделей перекладу</td></tr>
-<tr><td>Сповіщення</td><td>прогрес і завершення завантажень з онлайн-каталогів</td></tr>
+<tr><td>Інтернет</td><td>AI-запити, OPDS-каталоги<!-- sync -->, синхронізація з Google Диском<!-- /sync --><!-- openlibrary -->, пошук обкладинки й опису в Open Library<!-- /openlibrary -->, завантаження книг і мовних моделей перекладу</td></tr>
+<tr><td>Сповіщення</td><td>прогрес і завершення завантажень з онлайн-каталогів; нагадування про недочитану книгу — його створює сам пристрій, вимкнути можна в «Налаштуваннях»</td></tr>
 <tr><td>Фонова служба відтворення</td><td>аудіокниги й озвучування книги при згорнутому застосунку</td></tr>
 <tr><td>Оплата в Google Play</td><td>разова покупка «Відкрити все назавжди» (розділ 5.6)</td></tr>
 </table>
@@ -299,7 +323,7 @@ ReaderNew немає)<!-- /sync -->.</li>
 <!-- ================================ ENGLISH ================================ -->
 <article data-lang="en" lang="en">
 <h2 style="margin-top:1rem">Privacy Policy</h2>
-<p class="meta">Effective: 27 October 2026 · Last updated: 17 December 2026</p>
+<p class="meta">Effective: 27 October 2026 · Last updated: 25 December 2026</p>
 
 <div class="summary">
 <p>In short: the developer of the ReaderNew app for Android <strong>does not collect data about you</strong>; the developer only receives the reports on AI answers that you
@@ -309,9 +333,10 @@ and, if you turn on sync yourself, in your own Google Drive too (5.7)<!-- /sync 
 Data leaves the device in these cases, each described below: the AI service you connected yourself — your
 questions with a text passage and book details, and also service requests without book data (5.1); a report on
 an AI answer (5.3); an online book catalog or a web page you share with the app (5.4); translation — the Google ML Kit library sends Google technical
-diagnostics (5.5); Google Play — the purchase and purchase checks (5.6)<!-- sync -->; your Google Drive — sync, if you turn it on (5.7)<!-- /sync -->. In addition, Android itself may make a
+diagnostics (5.5); Google Play — the purchase and purchase checks (5.6)<!-- sync -->; your Google Drive — sync, if you turn it on (5.7)<!-- /sync --><!-- openlibrary -->; Open Library —
+the title, author and language of a book whose cover and description you look up yourself (5.8)<!-- /openlibrary -->. In addition, Android itself may make a
 backup to your Google account (section 2) and pass anonymized crash reports to Google Play (section 6). In Google
-Play terms, sending data to an AI service<!-- sync -->, Drive sync<!-- /sync --> and the ML Kit diagnostics count as data "collected" by the app, and
+Play terms, sending data to an AI service<!-- sync -->, Drive sync<!-- /sync --><!-- openlibrary -->, the Open Library search<!-- /openlibrary --> and the ML Kit diagnostics count as data "collected" by the app, and
 they are marked that way in the Data safety section of the app's Google Play page.</p>
 </div>
 
@@ -329,14 +354,16 @@ on — section 5.7)<!-- /sync -->, in its own protected app storage:</p>
 <li>the AI chat history for each book (if you use AI), which you can clear at any time;</li><!-- sync -->
 <li>the e-mail address, name and ID of your Google account, if you connected Google Drive for sync (section 5.7);</li><!-- /sync -->
 <li>a note from Google Play that you are under 18 — only the time of its last such answer, kept for no more than 90 days (section 8);</li>
-<li>caches of covers and converted books.</li>
+<!-- openlibrary --><li>covers and descriptions you added from Open Library, and your consent to that search (section 5.8);</li>
+<!-- /openlibrary --><li>caches of covers and converted books.</li>
 </ul>
 <p>This data is not sent to the developer, except the AI answer you report yourself (section 5.3).
 An AI service receives only what section 5.1 lists, and only on your action. The data is deleted together with the app or through "Clear data" in the system settings.</p>
 <p><strong>Backup.</strong> Android may back up the library database and settings to your Google account using
 the system backup (Android Auto Backup) if you have enabled it on the device. The backup is yours and is kept
 under Google's rules; the developer has no access to it. AI keys, catalogue passwords, the Google Play age note (section 8) and caches are excluded
-from the backup<!-- sync -->, as are the Google Drive account, the device identifier and sync service data<!-- /sync -->.</p>
+from the backup<!-- sync -->, as are the Google Drive account, the device identifier and sync service data<!-- /sync --><!-- openlibrary -->, and so are covers and
+descriptions added from Open Library<!-- /openlibrary -->.</p>
 
 <h3>3. File access</h3>
 <p>The app does not request access to all storage on the device. You choose books and folders yourself through
@@ -368,9 +395,10 @@ you clear the chat;</li>
 characters), reading progress as a percentage, the current chapter title and whether the book is marked as
 finished;</li>
 <li>the language to answer in, per the AI settings ("In the app language": the app's language, which is the system language under "System default"; "In the book's language": the book's language, or the app's language if it is unknown; "Same as the question": nothing), and the app's answer rules;</li>
-<li>for the ★ menu recommendations (Similar books, Recommend by taste, Next in series), also the current book's
+<li>for the ★ menu recommendations (Similar books, Recommend for my taste, Next in series), also the current book's
 genres and a list of up to 40 other books in your library: titles, authors, series with number, genres and
-reading status (finished, reading), without annotations, reading positions or the text of those books.</li>
+reading status (finished, reading), and, for Recommend for my taste, also your ratings and the "Favorites" and "Want to
+read" marks of those books and the current one; without annotations, reading positions or the text of those books.</li>
 </ul>
 <p>The whole book file, file paths, notes and bookmarks are never sent. For PDF and TXT files, the book title is the file name (for a PDF named "Author - Title", the author too), and
 that is what is sent as the title; the same applies when a book in another format (EPUB, FB2, MOBI, DOCX and so on) or a CBZ comic has no title in its metadata. If a service or model does not answer or
@@ -407,6 +435,8 @@ that catalogue's server, which sees your requests the way a website sees a brows
 and password, if required, are stored encrypted on the device only. The developer is not a party to this
 exchange.</p>
 <p>The connection to a catalogue is encrypted (HTTPS). The exception is a catalogue you added yourself with an <code>http://</code> address and confirmed in the “Insecure connection” dialog: for it, the address, login, password and books are sent unencrypted, and anyone on the same network or along the way to the server can see or alter them. Built-in catalogues and downloads by direct link use HTTPS only.</p>
+<p>A downloaded book is kept in the app’s own storage or, if you have chosen a folder, in that folder; from the app’s
+storage it disappears when you uninstall the app, and it is not part of the Android backup.</p>
 <p>Books in the built-in catalogues and their terms of use come from the libraries themselves. Copyright terms differ
 between countries, so check that a book is free where you live. For catalogues and files you add yourself, you are
 responsible for the rights to those books. Rights holders: <a href="mailto:ysobchuk594@gmail.com">ysobchuk594@gmail.com</a>.</p>
@@ -492,6 +522,26 @@ trial period, deleting nothing.</li>
 </ul>
 <!-- /sync -->
 
+<!-- openlibrary -->
+<p><strong>5.8. Cover and description from Open Library, only on your action.</strong> For a book without a cover or a
+description, "Info" has the action "Find cover and description". It searches Open Library (openlibrary.org), an open
+catalog run by the non-profit Internet Archive (USA). Before the first search the app explains what will be sent and asks
+for your consent; without it, no request is made. You can withdraw your consent in the same place, with "Withdraw
+consent" at the bottom of the search window; a cover and description you have already added stay. The app never searches
+by itself, in the background or for your whole library.</p>
+<p><strong>What is sent.</strong> When you tap "Search": the title and author from the fields you see and can edit, and
+the language of the book if the file states it. After that: the catalog numbers of the found books and covers, to show
+them to you and download what you choose. Like any website, the server sees the IP address of your device, and also the
+name and version of the app (the User-Agent header). The book file, its text, the rest of your library, reading progress,
+e-mail address and device identifiers are not sent. The connection is always encrypted (HTTPS).</p>
+<p><strong>Who receives it.</strong> The Internet Archive, under its own
+<a href="https://archive.org/about/terms">terms and privacy policy</a>. Covers may come from its archive.org servers. The
+developer is not a party to this exchange and does not receive this data.</p>
+<p><strong>What stays on the device.</strong> The cover and description you chose, and a link to the book's page in the
+catalog. They are not included in the Android backup<!-- sync --> and are not synced<!-- /sync -->; you can delete them in
+the same place with "Remove what was added".</p>
+<!-- /openlibrary -->
+
 <h3>6. What the app does not do</h3>
 <ul>
 <li>It has no analytics of its own, sends no usage statistics to the developer and uses no advertising
@@ -507,8 +557,8 @@ under Google's rules.</p>
 <h3>7. Android permissions</h3>
 <table>
 <tr><th>Permission</th><th>Purpose</th></tr>
-<tr><td>Internet</td><td>AI requests, OPDS catalogues<!-- sync -->, Google Drive sync<!-- /sync -->, downloading books and translation language models</td></tr>
-<tr><td>Notifications</td><td>progress and completion of downloads from online catalogues</td></tr>
+<tr><td>Internet</td><td>AI requests, OPDS catalogues<!-- sync -->, Google Drive sync<!-- /sync --><!-- openlibrary -->, cover and description search in Open Library<!-- /openlibrary -->, downloading books and translation language models</td></tr>
+<tr><td>Notifications</td><td>progress and completion of downloads from online catalogues; a reminder about an unfinished book — created on the device itself, can be turned off in Settings</td></tr>
 <tr><td>Foreground media playback service</td><td>audiobooks and reading aloud while the app is in the background</td></tr>
 <tr><td>Google Play billing</td><td>the one-time "Unlock everything forever" purchase (section 5.6)</td></tr>
 </table>
